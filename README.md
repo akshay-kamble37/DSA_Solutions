@@ -148,6 +148,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2942-find-words-containing-character](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2942-find-words-containing-character) |
 | [2974-minimum-number-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2974-minimum-number-game) |
+| [3379-transformed-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3379-transformed-array) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3731-find-missing-elements](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -238,6 +239,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2974-minimum-number-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3360-stone-removal-game) |
+| [3379-transformed-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3379-transformed-array) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3417-zigzag-grid-traversal-with-skip) |
 ## Two Pointers
 |  |
