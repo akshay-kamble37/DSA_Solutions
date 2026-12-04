@@ -88,6 +88,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [2063-vowels-of-all-substrings](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2942-find-words-containing-character) |
+| [3884-first-matching-character-from-both-ends](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -261,6 +262,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0905-sort-array-by-parity](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
