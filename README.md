@@ -485,6 +485,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2360-longest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
 | ------- |
@@ -561,6 +562,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2360-longest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -668,6 +670,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2360-longest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Union-Find
 |  |
 | ------- |
@@ -682,6 +685,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1559-detect-cycles-in-2d-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
