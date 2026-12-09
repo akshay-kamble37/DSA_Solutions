@@ -114,6 +114,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0435-non-overlapping-intervals](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0477-total-hamming-distance](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0477-total-hamming-distance) |
 | [0496-next-greater-element-i](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0605-can-place-flowers) |
@@ -295,6 +296,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0258-add-digits](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0326-power-of-three) |
 | [0445-add-two-numbers-ii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0445-add-two-numbers-ii) |
+| [0477-total-hamming-distance](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0477-total-hamming-distance) |
 | [0877-stone-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -570,6 +572,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0222-count-complete-tree-nodes](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0389-find-the-difference](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0461-hamming-distance) |
+| [0477-total-hamming-distance](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0477-total-hamming-distance) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## DP on Trees
 |  |
