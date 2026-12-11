@@ -48,6 +48,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0901-online-stock-span](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -306,6 +307,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1512-number-of-good-pairs](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1512-number-of-good-pairs) |
 | [2063-vowels-of-all-substrings](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2235-add-two-integers](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2235-add-two-integers) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3360-stone-removal-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3360-stone-removal-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -381,6 +383,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0146-lru-cache](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0206-reverse-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0445-add-two-numbers-ii) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Doubly-Linked List
 |  |
 | ------- |
