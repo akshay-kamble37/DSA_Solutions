@@ -154,6 +154,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2248-intersection-of-multiple-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2942-find-words-containing-character](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2942-find-words-containing-character) |
@@ -192,6 +193,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1512-number-of-good-pairs](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1748-sum-of-unique-elements) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2248-intersection-of-multiple-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3731-find-missing-elements](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -216,6 +218,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2248-intersection-of-multiple-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2974-minimum-number-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
@@ -409,6 +412,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0992-subarrays-with-k-different-integers](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1512-number-of-good-pairs](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1748-sum-of-unique-elements) |
+| [2248-intersection-of-multiple-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 ## Tree
 |  |
 | ------- |
