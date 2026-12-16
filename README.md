@@ -159,6 +159,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2942-find-words-containing-character](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2942-find-words-containing-character) |
 | [2974-minimum-number-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2974-minimum-number-game) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3379-transformed-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3379-transformed-array) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3731-find-missing-elements](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3731-find-missing-elements) |
@@ -195,6 +196,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2248-intersection-of-multiple-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2395-find-subarrays-with-equal-sum) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3731-find-missing-elements](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -389,6 +391,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0445-add-two-numbers-ii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0445-add-two-numbers-ii) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Doubly-Linked List
 |  |
 | ------- |
