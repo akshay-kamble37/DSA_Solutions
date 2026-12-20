@@ -160,6 +160,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [2248-intersection-of-multiple-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2942-find-words-containing-character](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2942-find-words-containing-character) |
 | [2974-minimum-number-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2974-minimum-number-game) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -507,6 +508,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2360-longest-cycle-in-a-graph) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
@@ -585,6 +587,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2360-longest-cycle-in-a-graph) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Bit Manipulation
 |  |
@@ -615,6 +618,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1765-map-of-highest-peak](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1765-map-of-highest-peak) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/3417-zigzag-grid-traversal-with-skip) |
 ## Binary Search Tree
 |  |
@@ -711,6 +715,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [1559-detect-cycles-in-2d-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Directed Acyclic Graph
 |  |
