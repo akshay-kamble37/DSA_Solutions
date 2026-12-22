@@ -143,6 +143,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0994-rotting-oranges](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -585,6 +586,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0886-possible-bipartition](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0886-possible-bipartition) |
 | [0994-rotting-oranges](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1765-map-of-highest-peak](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1765-map-of-highest-peak) |
@@ -617,6 +619,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0733-flood-fill](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1765-map-of-highest-peak](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1765-map-of-highest-peak) |
