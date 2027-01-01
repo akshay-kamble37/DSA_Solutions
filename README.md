@@ -299,6 +299,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0678-valid-parenthesis-string](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0877-stone-game) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2063-vowels-of-all-substrings](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2063-vowels-of-all-substrings) |
 ## Greedy
 |  |
@@ -715,6 +716,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0886-possible-bipartition](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0886-possible-bipartition) |
 | [1791-find-center-of-star-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2360-longest-cycle-in-a-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2685-count-the-number-of-complete-components) |
@@ -745,6 +747,7 @@ This repository contains all my Data Structures and Algorithms solutions.
 | [0207-course-schedule](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/2360-longest-cycle-in-a-graph) |
 ## Kosaraju's Algorithm
 |  |
@@ -780,8 +783,10 @@ This repository contains all my Data Structures and Algorithms solutions.
 | ------- |
 | [0743-network-delay-time](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/0743-network-delay-time) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/akshay-kamble37/DSA_Solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 <!---LeetCode Topics End-->
